@@ -1,11 +1,16 @@
 import json
+import os
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import numpy as np
+
+os.environ.setdefault("TF_USE_LEGACY_KERAS", "1")
+
 import tensorflow as tf
 import tensorflow_hub as hub
 from PIL import Image
+
 
 
 def process_image(image: np.ndarray, image_size: int = 224) -> np.ndarray:

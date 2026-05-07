@@ -1,0 +1,7 @@
+tensorflow
+tensorflow-datasets
+tensorflow-hub
+matplotlib
+importlib_resources
+numpy
+pillow
